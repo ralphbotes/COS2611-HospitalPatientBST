@@ -1,0 +1,63 @@
+# Compiled source
+*.o
+*.obj
+*.lo
+*.slo
+*.out
+*.class
+*.so
+*.dylib
+*.dll
+*.exe
+*.a
+*.lib
+
+# Build directories
+/build/
+/bin/
+/Debug/
+/Release/
+/dist/
+/CMakeFiles/
+/cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Visual Studio
+*.VC.db
+*.VC.opendb
+*.sdf
+*.suo
+*.user
+*.pdb
+*.idb
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.cachefile
+*.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion / JetBrains
+.idea/
+*.iml
+
+# Mac / Linux
+.DS_Store
+*.swp
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
